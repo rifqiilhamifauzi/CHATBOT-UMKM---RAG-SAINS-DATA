@@ -1,0 +1,59 @@
+PANDUAN PENETAPAN HARGA, LABA, DAN BEP UMKM
+TERAKHIR DIPERBARUI: 30 November 2026
+SUMBER:
+- Badan Pusat Statistik: https://www.bps.go.id/
+- Kementerian Koperasi dan UKM RI: https://kemenkopukm.go.id/
+- Panduan bisnis Usaha Mikro dan Kecil Bank Indonesia: https://www.bi.go.id/
+BATAS CAKUPAN: Prinsip penghitungan biaya, harga, margin, dan impas untuk UMKM.
+Contoh angka bersifat ilustratif dan bukan acuan pajak atau harga pasar.
+
+KOMPONEN BIAYA
+Biaya langsung meliputi bahan baku, kemasan, tenaga produksi langsung,
+dan biaya yang berubah bersama jumlah produksi.
+Biaya tetap meliputi sewa, penyusutan, aplikasi, gaji tetap, dan biaya operasional
+yang tidak berubah secara langsung dengan satu unit produksi.
+
+PERHITUNGAN HARGA DASAR
+Harga dasar dapat dihitung sebagai biaya penuh per unit ditambah margin yang diinginkan.
+Biaya penuh = biaya langsung per unit ditambah alokasi biaya tetap per unit
+yang didasarkan pada estimasi volume penjualan.
+
+CONTOH HARGA JUAL
+Jika biaya langsung Rp10.000 dan alokasi biaya tetap Rp3.000,
+biaya penuh per unit adalah Rp13.000.
+Dengan target laba Rp4.000 per unit, harga dasar adalah Rp17.000.
+Belum ada jaminan bahwa pelanggan atau pasar menerima harga tersebut,
+sehingga perlu pengujian nilai dan daya beli.
+
+MARGIN KONTRIBUSI
+Margin kontribusi per unit = harga jual dikurangi biaya variabel per unit.
+Angka ini menunjukkan kontribusi setiap unit untuk menutup biaya tetap
+dan menghasilkan laba.
+
+TITIK IMPAS UNIT
+BEP unit = biaya tetap dibagi margin kontribusi per unit.
+Contoh biaya tetap Rp3.000.000 per bulan dan margin kontribusi Rp15.000 per unit
+menghasilkan BEP sekitar 200 unit.
+Pembulatan, pajak, potongan, retur, dan biaya lain perlu dipertimbangkan.
+
+TITIK IMPAS PENJUALAN
+BEP penjualan = biaya tetap dibagi rasio margin kontribusi.
+Rasio margin kontribusi = margin kontribusi dibagi harga jual.
+Gunakan angka ini untuk membuat target omzet bulanan yang realistis.
+
+TARGET LABA
+Penjualan untuk target laba = (biaya tetap ditambah target laba)
+dibagi margin kontribusi per unit.
+Contoh tidak boleh dipahami sebagai laba bersih bila pembayaran pajak,
+penyusutan, pembayaran bunga, dan biaya tidak terduga belum masuk.
+
+PENGUJIAN HARGA
+Bandingkan harga dengan alternatif pesaing, kualitas, kemudahan, lokasi,
+waktu pengiriman, garansi, dan persepsi pelanggan.
+Gunakan uji harga dengan jumlah pembeli terbatas sebelum perubahan permanen.
+Perubahan harga perlu mempertimbangkan elastisitas permintaan dan biaya substitusi.
+
+PROMOSI DAN DISKON
+Hitung dampak diskon terhadap margin, omzet, dan titik impas.
+Diskon yang besar dapat menambah penjualan tetapi menurunkan kontribusi per unit.
+Rumus minimum tambahan penjualan harus dihitung agar promosi tidak merugikan.

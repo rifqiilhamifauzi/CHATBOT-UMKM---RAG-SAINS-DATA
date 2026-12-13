@@ -1,0 +1,58 @@
+PANDUAN PERENCANAAN USAHA DAN MODAL UMKM
+TERAKHIR DIPERBARUI: 30 November 2026
+SUMBER:
+- Kementerian Koperasi dan UKM RI: https://kemenkopukm.go.id/
+- Otoritas Jasa Keuangan, Literasi dan Inklusi Keuangan: https://ojk.go.id/id/kanal/edukasi-dan-perlindungan-konsumen/Pages/literasi-keuangan.aspx
+- Bank Indonesia: https://www.bi.go.id/
+BATAS CAKUPAN: Perencanaan awal usaha mikro dan kecil di Indonesia.
+Dokumen ini bukan rekomendasi investasi atau penjamin persetujuan pembiayaan.
+
+RENCANA USAHA SEDERHANA
+Rencana usaha perlu memuat masalah pelanggan, tawaran produk atau jasa, target pasar,
+struktur biaya, strategi penjualan, kebutuhan modal, dan indikator keberhasilan.
+Pemilik usaha sebaiknya menuliskan asumsi secara eksplisit agar mudah diuji.
+
+TARGET PASAR
+Uraikan segmen pelanggan berdasarkan kebutuhan, lokasi, kebiasaan membeli, kemampuan
+berbelanja, dan frekuensi pembelian. Hindari target pasar yang terlalu luas.
+Contoh: mahasiswa yang membutuhkan makan siang cepat, bukan seluruh mahasiswa kota.
+Gunakan survei singkat, uji penjualan terbatas, atau wawancara untuk membuktikan permintaan.
+
+VALIDASI IDE
+Uji permintaan sebelum membeli stok atau peralatan dalam jumlah besar.
+Langkah praktis meliputi landing page sederhana, preorder, pembelian pilot, dan penawaran
+kepada calon pelanggan. Catat jumlah penawaran, jumlah tertarik, pembeli, komplain,
+dan alasan pembatalan.
+
+MODAL AWAL
+Pisahkan kebutuhan modal menjadi modal kerja, aset tetap, dan dana cadangan.
+Contoh modal kerja meliputi bahan baku, kemasan, ongkos kirim, promosi, dan gaji awal.
+Aset tetap meliputi mesin, komputer, meja, dan peralatan berumur panjang.
+Dana cadangan sebaiknya disiapkan untuk membayar kewajiban saat penjualan belum stabil.
+
+SUMBER MODAL
+Sumber modal dapat berasal dari tabungan pemilik, keluarga, mitra, pembiayaan lembaga
+keuangan, atau pinjaman usaha sesuai kelayakan. Pastikan biaya bunga, jadwal angsuran,
+jaminan, dan konsekuensi keterlambatan dipahami sebelum menandatangani.
+OJK menyediakan kanal resmi untuk memeriksa lembaga keuangan dan mengajukan pengaduan.
+
+SIMPLE BREAK-EVEN CHECK
+Perkirakan biaya tetap bulanan, margin kontribusi rata-rata, dan titik impas penjualan.
+Titik impas unit = biaya tetap dibagi margin kontribusi per unit.
+Jika estimasi penjualan aktual lebih kecil dari titik impas, tinjau harga, biaya,
+nilai penjualan, atau model operasional sebelum menambah modal.
+
+MANFAATKAN PENDANAAN SECARA TERUKUR
+Gunakan pinjaman untuk kebutuhan produktif yang menghasilkan arus kas atau efisiensi.
+Jangan menggunakan kredit konsumtif untuk menutup operasional yang terus rugi.
+Susun skenario terbaik, dasar, dan buruk untuk omzet, biaya bahan, penjualan, serta
+keterlambatan pelanggan membayar.
+
+CHECKLIST PRA-PELUNCURAN
+1. Jelaskan pelanggan dan masalah yang ingin diselesaikan.
+2. Tetapkan harga pengujian dan satu proposisi nilai.
+3. Hitung modal minimum dan dana cadangan.
+4. Tentukan pengeluaran yang boleh ditunda.
+5. Siapkan cara mencatat penjualan, stok, biaya, dan piutang.
+6. Jalankan uji penjualan selama periode terbatas.
+7. Evaluasi hasil berdasarkan pelanggan, kontribusi laba, dan kepuasan.

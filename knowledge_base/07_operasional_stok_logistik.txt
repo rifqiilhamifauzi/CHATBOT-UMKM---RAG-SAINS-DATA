@@ -1,0 +1,67 @@
+PANDUAN OPERASIONAL, STOK, DAN LOGISTIK UMKM
+TERAKHIR DIPERBARUI: 30 November 2026
+SUMBER:
+- Kementerian Perindustrian RI: https://kemenperin.go.id/
+- Kementerian Perdagangan RI: https://kemendag.go.id/
+- Badan Standar Nasional Indonesia: https://bsn.go.id/
+BATAS CAKUPAN: Operasional usaha dagang dan produksi skala mikro hingga kecil.
+Standar teknis, sertifikasi, higienitas, dan ketentuan transportasi perlu diperiksa
+menurut jenis produk dan wilayah tujuan.
+
+PROSEDUR OPERASIONAL SEDERHANA
+Dokumentasikan proses penerimaan pesanan, produksi atau pengambilan,
+pemeriksaan, pengepakan, pengiriman, dan konfirmasi penerimaan.
+Satu alur yang konsisten mengurangi kesalahan dan memudahkan pelatihan.
+
+MANAJEMEN STOK
+Stok dibagi menjadi bahan baku, barang dalam proses, barang jadi,
+stok cadangan, dan barang rusak atau kedaluwarsa.
+Catat kuantitas awal, pembelian, penggunaan, penjualan, penyesuaian,
+retur, kerusakan, dan kuantitas akhir.
+
+PENGHITUNGAN STOK
+Lakukan stock opname berkala, misalnya mingguan untuk barang cepat,
+bulanan untuk barang lambat, dan saat terjadi selisih besar.
+Bandingkan catatan sistem dengan stok fisik, lokasi, satuan,
+dan nomor batch bila relevan.
+
+PENENTUAN TITIK PEMESANAN
+Titik pemesanan mempertimbangkan permintaan harian, waktu tunggu,
+dan stok pengaman. Kebutuhan spesifik dihitung berdasarkan pola permintaan
+dan stabilitas penyedia.
+
+CONTOH PRAKTIS
+Jika permintaan rata-rata 10 unit per hari, waktu tunggu lima hari,
+dan stok pengaman 20 unit, titik pemesanan dapat dihitung
+sebagai permintaan selama tunggu ditambah stok pengaman.
+Contoh ini adalah ilustrasi dan bukan formula untuk semua jenis barang.
+
+FIFO DAN PENYIMPANAN
+Gunakan First In First Out untuk produk yang memiliki masa kedaluwarsa.
+Pisahkan stok lama dan baru secara fisik atau sistem.
+Untuk pangan, tambahkan kontrol suhu, kebersihan, tanggal produksi,
+dan proses penarikan produk bila dibutuhkan.
+
+PENGEMASAN
+Kemasan harus melindungi produk, sesuai ukuran, meminimalkan kerusakan,
+dan memuat informasi yang benar.
+Untuk bahan berbahaya atau produksi tertentu, uji ketentuan pengiriman
+dan simbol peringatan sebelum distribusi.
+
+PENGIRIMAN
+Bandingkan layanan berdasarkan tarif, waktu, jangkauan,
+kemampuan penjemputan, asuransi, pelacakan, dan klaim kerusakan.
+Masukkan berat, volume, serta kemungkinan paket ditolak.
+Konfirmasikan alamat dan nomor penerima sebelum kurir berangkat.
+
+MITRA DAN PEMASOK
+Periksa kualitas, ketepatan, harga, syarat pembayaran,
+minimum pembelian, kapasitas, dan ketergantungan pada satu pemasok.
+Dokumentasikan spesifikasi dan inspeksi awal untuk mengurangi kesalahpahaman.
+
+CHECKLIST HARIAN
+1. Perbarui pesanan yang perlu diproses.
+2. Periksa ketersediaan bahan atau stok.
+3. Validasi pesanan, alamat, dan pembayaran.
+4. Catat produksi atau pengambilan barang.
+5. Rekonsiliasi pengiriman dan bukti penerimaan.

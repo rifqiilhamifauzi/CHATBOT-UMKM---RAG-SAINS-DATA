@@ -1,0 +1,55 @@
+PANDUAN PEMBUKUAN, ARUS KAS, DAN LAPORAN UMKM
+TERAKHIR DIPERBARUI: 30 November 2026
+SUMBER:
+- Ikatan Akuntan Indonesia: https://www.iaiglobal.or.id/
+- OJK Literasi Keuangan: https://ojk.go.id/
+- Lembaga Sertifikasi Profesi, standar kompetensi dapat diakses melalui: https://lsp.iaj.or.id/
+BATAS CAKUPAN: Pembukuan sederhana untuk usaha mikro, dagang, dan jasa.
+Dokumen ini tidak menggantikan jasa akuntansi atau laporan keuangan yang diaudit.
+
+CATATAN DASAR
+Pembukuan yang baik mencatat transaksi secara kronologis, lengkap, dan dapat ditelusuri.
+Minimal catat tanggal, jenis transaksi, jumlah, pihak terkait, bukti, kategori,
+dan rekening kas atau bank. Simpan bukti berupa struk, faktur, bukti transfer, dan nota.
+
+ARUS KAS MASUK
+Arus kas masuk mencakup penjualan tunai, penerimaan piutang, dan pinjaman masuk.
+Omzet adalah nilai penjualan dan tidak sama dengan kas yang tersedia.
+Perlu dibedakan penjualan yang sudah dibayar, belum dibayar, dibatalkan, atau dikembalikan.
+
+ARUS KAS KELUAR
+Catat bahan baku, kemasan, biaya operasional, gaji, sewa, listrik, transportasi,
+pembayaran utang, pajak, dan pengambilan pribadi pemilik.
+Pengambilan pemilik harus tercatat terpisah agar tidak dianggap biaya operasional.
+
+CATATAN KAS SEDERHANA
+Saldo kas dapat dihitung sebagai saldo awal ditambah penerimaan dikurangi pengeluaran.
+Bandingkan catatan kas dengan uang fisik dan mutasi rekening secara rutin.
+Selisih perlu diteliti dengan bukti transaksi dan tanggal yang terkait.
+
+LAPORAN LABA RUGI SEDERHANA
+Pendapatan = jumlah penjualan bersih dalam periode.
+HPP = persediaan awal ditambah pembelian dikurangi persediaan akhir untuk usaha dagang.
+Pada usaha jasa atau produksi, sesuaikan komponen biaya langsung dan biaya produksi.
+Laba operasi = pendapatan dikurangi biaya langsung dan biaya operasional.
+
+LAPORAN ARUS KAS SEDERHANA
+Kelompokkan arus kas menjadi operasional, investasi, dan pendanaan.
+Arus kas operasional mencerminkan penerimaan dan pengeluaran kegiatan utama.
+Arus kas investasi mencatat pembelian atau penjualan aset.
+Arus kas pendanaan mencatat penyetoran modal, pinjaman, pembayaran pokok, dan pengambilan.
+
+MENYUSUN SALDO KAS KE DEPAN
+Buat perkiraan kas untuk 4 sampai 12 minggu.
+Untuk setiap minggu, catat perkiraan kas masuk, kas keluar wajib, kas keluar opsional,
+saldo minimum, dan peluang kekurangan kas.
+Perencanaan ini membantu memutuskan kapan menunda pembelian atau menagih piutang.
+
+CHECKLIST BULANAN
+1. Rekonsiliasi rekening bank.
+2. Rekonsiliasi kas dan stok.
+3. Catat semua transaksi tanpa bukti yang hilang.
+4. Laporkan piutang yang jatuh tempo.
+5. Laporkan utang yang jatuh tempo.
+6. Hitung laba sederhana dan saldo kas.
+7. Tinjau kategori biaya yang meningkat.
