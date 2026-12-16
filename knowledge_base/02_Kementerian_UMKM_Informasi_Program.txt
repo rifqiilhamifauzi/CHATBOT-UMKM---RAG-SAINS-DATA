@@ -1,0 +1,67 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: INFORMASI UMUM, PEMBERDAYAAN, DAN PROGRAM KEMENTERIAN UMKM
+
+Metadata
+- Sumber: Kementerian Usaha Mikro, Kecil, dan Menengah Republik Indonesia
+- Portal: https://umkm.go.id/
+- Contoh informasi kebijakan pajak UMKM: https://umkm.go.id/news/hrbsepuznsigv7yhhguv7j0j
+- Contoh informasi kebijakan: https://umkm.go.id/news/ysglkjshi6kr2a13pc2drfe2
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Portal dan publikasi resmi pemerintah
+
+1. RUANG LINGKUP
+File ini menjadi sumber pengantar untuk pertanyaan mengenai kebijakan, pemberdayaan, informasi program, dan pengembangan UMKM. Informasi program yang memiliki periode pendaftaran, kuota, atau persyaratan khusus harus selalu diperiksa pada pengumuman terbaru.
+
+2. MATERI PENGETAHUAN
+Kementerian UMKM merupakan instansi pemerintah yang menangani urusan pemerintahan di bidang usaha mikro, kecil, dan menengah. Portal resminya memuat berita, kebijakan, program, dan informasi yang berkaitan dengan pengembangan UMKM.
+
+Jenis informasi yang dapat dicari pada portal:
+- Kebijakan dan regulasi UMKM.
+- Program pemberdayaan dan pengembangan kapasitas usaha.
+- Informasi pembiayaan dan akses pasar.
+- Pelatihan, pendampingan, dan peningkatan kualitas usaha.
+- Informasi kolaborasi pemerintah dengan lembaga atau mitra.
+- Berita kebijakan terbaru yang berdampak pada pelaku UMKM.
+
+3. PRINSIP MENJAWAB PERTANYAAN PROGRAM
+Ketika pengguna menanyakan program bantuan:
+- Identifikasi lokasi usaha, jenis usaha, skala usaha, kebutuhan, dan status legalitas.
+- Bedakan bantuan modal, bantuan alat, pelatihan, pendampingan, promosi, dan fasilitasi sertifikasi.
+- Jangan menyatakan suatu program sedang dibuka jika tidak ada pengumuman resmi terbaru.
+- Jangan menjanjikan pengguna pasti lolos.
+- Sampaikan bahwa syarat, kuota, periode, dan mekanisme seleksi dapat berbeda pada setiap program.
+
+4. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Program apa saja yang dapat membantu UMKM berkembang?
+Arah jawaban: Jelaskan kategori dukungan seperti pelatihan, pendampingan, akses pembiayaan, promosi, digitalisasi, dan fasilitasi legalitas. Minta jenis kebutuhan pengguna untuk mempersempit rekomendasi.
+
+Q: Apakah pemerintah menyediakan bantuan modal untuk UMKM?
+Arah jawaban: Jelaskan bahwa terdapat skema pembiayaan/program pemerintah seperti KUR dan program lain sesuai kebijakan yang berlaku. Bedakan kredit/pembiayaan dari hibah/bantuan gratis.
+
+Q: Bagaimana cara mengetahui pendaftaran bantuan UMKM masih dibuka?
+Arah jawaban: Arahkan ke pengumuman resmi kementerian, dinas daerah, atau penyelenggara program. Chatbot tidak boleh mengarang status pembukaan dan kuota.
+
+Q: Saya ingin mengikuti pelatihan UMKM. Ke mana harus mencari informasi?
+Arah jawaban: Arahkan ke portal Kementerian UMKM, dinas yang membidangi UMKM di daerah, dan penyelenggara pelatihan resmi.
+
+5. DATA KONTEKSTUAL YANG PERLU DITANYAKAN
+- Kabupaten/kota lokasi usaha.
+- Bidang usaha dan produk.
+- Skala atau tahap perkembangan usaha.
+- Kebutuhan utama: modal, alat, pelatihan, sertifikasi, pemasaran, atau pendampingan.
+- Legalitas yang telah dimiliki.
+- Apakah pengguna mencari program yang sedang dibuka saat ini.
+
+6. BATASAN
+- Portal berita tidak otomatis berarti program masih menerima pendaftaran.
+- Jangan menyimpulkan bahwa seluruh pelaku UMKM berhak menerima bantuan.
+- Jangan mengarang nama program, jadwal, kuota, nilai bantuan, atau persyaratan.
+- Untuk informasi daerah, arahkan ke dinas kabupaten/kota atau provinsi yang berwenang.
+- Periksa tanggal publikasi dan masa berlaku informasi.
+
+7. SUMBER
+1) Kementerian UMKM: https://umkm.go.id/
+2) Contoh publikasi kebijakan: https://umkm.go.id/news/hrbsepuznsigv7yhhguv7j0j
+3) Contoh publikasi kebijakan: https://umkm.go.id/news/ysglkjshi6kr2a13pc2drfe2
+
+Catatan: File ini merupakan ringkasan orientasi. Detail program harus diambil dari dokumen/pengumuman resmi program yang spesifik.

@@ -1,0 +1,67 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: SPP-IRT, REGISTRASI PANGAN OLAHAN, DAN IZIN EDAR BPOM
+
+Metadata
+- Sumber utama: Badan Pengawas Obat dan Makanan (BPOM)
+- Portal BPOM: https://www.pom.go.id/
+- Layanan Direktorat Registrasi Pangan Olahan: https://registrasipangan.pom.go.id/layanan
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Portal dan layanan resmi BPOM
+
+1. RUANG LINGKUP
+File ini membantu chatbot menjawab pertanyaan awal tentang perbedaan SPP-IRT dan registrasi pangan olahan BPOM, persyaratan produk, tahapan registrasi, label, keamanan pangan, dan keterbatasan informasi status pengajuan.
+
+2. KONSEP DASAR
+SPP-IRT:
+Sertifikat Pemenuhan Komitmen Produksi Pangan Olahan Industri Rumah Tangga. Jalur ini berlaku untuk jenis pangan dan kondisi usaha yang memenuhi kriteria peraturan. Tidak semua pangan olahan dapat menggunakan jalur SPP-IRT.
+
+Registrasi pangan olahan BPOM:
+Proses registrasi untuk produk pangan olahan yang wajib memperoleh izin edar BPOM sesuai ketentuan. Jenis produk, proses produksi, kemasan, komposisi, dan kategori pangan dapat memengaruhi jalur registrasi.
+
+Izin edar:
+Persetujuan/izin yang relevan untuk peredaran produk sesuai kategori dan ketentuan. NIB tidak otomatis menggantikan izin edar produk.
+
+3. INFORMASI DARI LAYANAN REGISTRASI PANGAN OLAHAN BPOM
+Halaman layanan BPOM menjelaskan bahwa:
+- Registrasi pangan olahan diawali dengan registrasi akun perusahaan untuk memperoleh akses.
+- Setelah akun tersedia, pemohon melakukan registrasi produk pangan olahan dan mengisi data serta mengunggah dokumen produk.
+- Pengajuan dan persyaratan dapat dibedakan menurut tingkat risiko.
+- Registrasi diajukan untuk setiap pangan olahan, termasuk bila terdapat perbedaan tertentu seperti jenis pangan, kemasan, komposisi, nama/alamat produsen atau rancangan label.
+- Penilaian keamanan pangan mengacu pada peraturan teknis, antara lain kategori pangan, cemaran, bahan tambahan pangan, label, informasi nilai gizi, klaim, dan ketentuan relevan lainnya.
+
+4. PERTANYAAN YANG HARUS DIKLARIFIKASI
+Sebelum menentukan jalur perizinan, chatbot sebaiknya menanyakan:
+- Produk apa yang dibuat?
+- Apakah produk berupa makanan/minuman siap saji, pangan kemasan, atau jenis lainnya?
+- Bagaimana proses produksi dan pengawetannya?
+- Apakah diproduksi sendiri atau oleh pihak lain?
+- Apakah produk memiliki masa simpan dan bagaimana penyimpanannya?
+- Apakah produk dipasarkan dalam kemasan eceran?
+- Apakah pengguna sudah memiliki NIB dan fasilitas produksi?
+
+5. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apa perbedaan PIRT dan BPOM MD?
+Arah jawaban: Jelaskan bahwa keduanya berkaitan dengan jalur pemenuhan ketentuan pangan, tetapi ruang lingkup dan kriteria produknya berbeda. Jangan menyederhanakan menjadi perbedaan skala usaha saja. Kelayakan harus diperiksa berdasarkan jenis produk dan ketentuan terbaru.
+
+Q: Apakah semua makanan rumahan wajib memiliki BPOM MD?
+Arah jawaban: Tidak dapat dijawab secara umum. Identifikasi kategori produk dan periksa apakah produk termasuk pangan yang dapat memperoleh SPP-IRT atau wajib registrasi BPOM.
+
+Q: Bagaimana tahapan registrasi pangan olahan BPOM?
+Arah jawaban: Gambaran umum: registrasi akun perusahaan, menyiapkan data/dokumen, mengajukan registrasi produk melalui sistem, mengunggah persyaratan, dan mengikuti evaluasi. Arahkan ke portal resmi untuk rincian terkini.
+
+Q: Apakah status izin edar produk saya sudah keluar?
+Arah jawaban: Chatbot tidak dapat mengakses akun registrasi pengguna. Minta pengguna memeriksa sistem resmi BPOM.
+
+6. BATASAN DAN PENGAMAN
+- Jangan menyatakan semua produk rumahan otomatis dapat menggunakan SPP-IRT.
+- Jangan menyatakan semua produk harus menggunakan BPOM MD.
+- Jangan memberi keputusan kelayakan produk tanpa detail komposisi, proses, kategori, dan kondisi produksi.
+- Jangan menjanjikan waktu persetujuan atau biaya tanpa sumber resmi terbaru.
+- Jangan memeriksa atau mengarang status registrasi individual.
+- Untuk keputusan produk tertentu, arahkan ke BPOM/Dinas Kesehatan/DPMPTSP sesuai kewenangan dan mekanisme terbaru.
+
+7. SUMBER
+1) BPOM: https://www.pom.go.id/
+2) Layanan Registrasi Pangan Olahan BPOM: https://registrasipangan.pom.go.id/layanan
+
+Catatan: SPP-IRT dan registrasi BPOM memiliki ketentuan teknis yang dapat berubah. Gunakan halaman layanan dan regulasi BPOM terkini.

@@ -10,9 +10,7 @@ from langchain_community.vectorstores import FAISS
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
 
 
-# ==========================================
 # 1. KONFIGURASI HALAMAN & DIREKTORI
-# ==========================================
 
 st.set_page_config(
     page_title="Asisten UMKM",
@@ -51,9 +49,8 @@ STARTER_TOPICS = [
 ]
 
 
-# ==========================================
+
 # 2. GAYA VISUAL & TIPOGRAFI
-# ==========================================
 
 CUSTOM_CSS = """
 <style>
@@ -347,9 +344,8 @@ div[data-testid="stMainBlockContainer"] .stButton > button p {
 st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
 
-# ==========================================
+
 # 3. VALIDASI KONFIGURASI SISTEM
-# ==========================================
 
 if not GEMINI_API_KEY:
     st.error("GEMINI_API_KEY tidak ditemukan. Pastikan file `.env` sudah diisi dengan benar.")
@@ -360,9 +356,7 @@ if not VECTORSTORE_DIR.exists() or not (VECTORSTORE_DIR / "index.faiss").exists(
     st.stop()
 
 
-# ==========================================
 # 4. INISIALISASI MODEL & VECTORSTORE
-# ==========================================
 
 @st.cache_resource
 def load_models():
@@ -422,9 +416,8 @@ def extract_answer_text(response):
     )
 
 
-# ==========================================
+
 # 5. FUNGSI RAG CHATBOT
-# ==========================================
 
 def rag_chat(vectorstore, llm, question, k=3):
     """Mencari k potongan dokumen relevan lalu menghasilkan jawaban terstruktur via Gemini."""
@@ -501,9 +494,8 @@ def render_references(references):
             )
 
 
-# ==========================================
+
 # 6. MEMUAT KOMPONEN & STATE
-# ==========================================
 
 try:
     llm, embeddings = load_models()
@@ -519,9 +511,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = []
 
 
-# ==========================================
 # 7. SIDEBAR KONTROL & INFORMASI RAG
-# ==========================================
 
 with st.sidebar:
     st.markdown(
@@ -580,9 +570,8 @@ with st.sidebar:
     st.caption("Model: `gemini-3.5-flash-lite` · Embedding: `gemini-embedding-001`")
 
 
-# ==========================================
 # 8. AREA UTAMA CHATBOT
-# ==========================================
+
 
 st.markdown(
     """

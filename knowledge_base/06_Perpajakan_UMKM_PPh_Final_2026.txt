@@ -1,0 +1,78 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: PERPAJAKAN UMKM DAN PPh FINAL 0,5 PERSEN
+
+Metadata
+- Sumber utama: Direktorat Jenderal Pajak (DJP)
+- Portal: https://www.pajak.go.id/
+- FAQ PP Nomor 20 Tahun 2026: https://pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/faq-pp-nomor-20-tahun-2026-penyesuaian-pengaturan-di-bidang-pajak-penghasilan-20261020
+- Siaran pers DJP: https://www.pajak.go.id/id/siaran-pers/pph-final-umkm-tetap-05-persen-djp-perkuat-ketepatan-sasaran
+- Artikel DJP: https://www.pajak.go.id/id/artikel/era-baru-pph-final-umkm-bentuk-nyata-insentif-tepat-sasaran
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Penjelasan dan FAQ resmi DJP
+
+1. RUANG LINGKUP
+Mencakup gambaran PPh Final bagi wajib pajak dengan peredaran bruto tertentu, tarif 0,5%, batas omzet, subjek yang memenuhi kriteria berdasarkan kebijakan 2026, kewajiban administrasi, dan pentingnya memeriksa status wajib pajak.
+
+2. INFORMASI KEBIJAKAN 2026
+Berdasarkan penjelasan DJP tentang PP Nomor 20 Tahun 2026:
+- Tarif PPh Final yang dibahas tetap 0,5% bagi wajib pajak yang memenuhi kriteria.
+- Batas peredaran bruto tertentu yang disebut dalam kebijakan adalah Rp4,8 miliar dalam satu tahun pajak.
+- FAQ DJP menjelaskan perlakuan bagi wajib pajak yang tetap memenuhi kriteria dan ketentuan peralihan bagi wajib pajak yang tidak lagi memenuhi kriteria.
+- Ketentuan subjek dan jangka waktu pemanfaatan fasilitas perlu diperiksa sesuai bentuk wajib pajak dan tanggal pendaftaran.
+- Ketentuan omzet sampai dengan Rp500 juta untuk wajib pajak orang pribadi harus dibaca sesuai syarat dan ketentuan yang berlaku, bukan dianggap sebagai pembebasan semua jenis pajak.
+
+PP Nomor 20 Tahun 2026 diundangkan pada 22 April 2026 menurut publikasi DJP. Jangan menggunakan informasi lama tanpa memeriksa perubahan tersebut.
+
+3. KONSEP DASAR
+PPh:
+Pajak Penghasilan atas penghasilan wajib pajak sesuai ketentuan perpajakan.
+
+PPh Final 0,5%:
+Skema PPh final atas peredaran bruto tertentu bagi wajib pajak yang memenuhi kriteria. Tarif dan subjek yang berhak harus mengikuti peraturan yang berlaku.
+
+Omzet/peredaran bruto:
+Jumlah peredaran usaha sebelum dikurangi biaya. Jangan menyamakan omzet dengan laba bersih.
+
+NPWP/NIK:
+Identitas perpajakan harus dipahami sesuai ketentuan administrasi perpajakan yang berlaku. Jangan menganggap kepemilikan NIB otomatis menyelesaikan seluruh kewajiban pajak.
+
+4. INFORMASI YANG PERLU DITANYAKAN
+- Bentuk wajib pajak: orang pribadi, PT perorangan, koperasi, atau badan lain.
+- Perkiraan omzet/peredaran bruto dalam satu tahun pajak.
+- Tahun mulai terdaftar sebagai wajib pajak.
+- Apakah menggunakan skema PPh Final atau ketentuan umum.
+- Jenis penghasilan dan kegiatan usaha.
+- Apakah pertanyaan mengenai PPh, PPN, pelaporan SPT, atau administrasi pajak lain.
+
+5. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Berapa tarif PPh Final UMKM?
+Arah jawaban: Jelaskan tarif 0,5% bagi wajib pajak yang memenuhi kriteria berdasarkan ketentuan yang berlaku. Sertakan bahwa tidak semua bentuk wajib pajak otomatis memenuhi syarat.
+
+Q: Apakah omzet Rp500 juta berarti bebas dari semua pajak?
+Arah jawaban: Tidak. Jelaskan bahwa ketentuan batas omzet tertentu berkaitan dengan perlakuan PPh orang pribadi sesuai syarat, bukan pembebasan semua jenis pajak atau kewajiban administrasi.
+
+Q: Bagaimana menghitung PPh Final jika omzet saya Rp10 juta?
+Arah jawaban: Pastikan dahulu pengguna memenuhi kriteria dan skema yang berlaku. Jika memenuhi tarif 0,5%, ilustrasi sederhana 0,5% x dasar omzet yang dikenai pajak = pajak terutang. Jelaskan asumsi dan pengecualian.
+
+Q: Apakah usaha yang belum untung tetap wajib pajak?
+Arah jawaban: Bedakan omzet, laba, status wajib pajak, jenis pajak, dan skema yang digunakan. Minta konteks tambahan dan jangan memberi keputusan pajak individual.
+
+Q: Apakah saya wajib melaporkan SPT?
+Arah jawaban: Jelaskan bahwa kewajiban pelaporan bergantung pada status dan ketentuan perpajakan. Arahkan ke DJP untuk panduan resmi.
+
+6. BATASAN DAN PENGAMAN
+- Jangan memberi nasihat pajak individual sebagai keputusan final.
+- Jangan menganggap seluruh UMKM otomatis berhak menggunakan tarif 0,5%.
+- Jangan menyamakan omzet dengan laba.
+- Jangan menyatakan omzet di bawah Rp500 juta bebas dari seluruh pajak.
+- Jangan menggunakan ketentuan lama tanpa memeriksa PP Nomor 20 Tahun 2026 dan aturan pelaksana.
+- Untuk kasus khusus, arahkan ke DJP/Kring Pajak atau konsultan pajak yang kompeten.
+- Cantumkan tanggal acuan informasi karena aturan dapat berubah.
+
+7. SUMBER
+1) FAQ DJP PP Nomor 20 Tahun 2026: https://pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/faq-pp-nomor-20-tahun-2026-penyesuaian-pengaturan-di-bidang-pajak-penghasilan-20261020
+2) Siaran pers DJP: https://www.pajak.go.id/id/siaran-pers/pph-final-umkm-tetap-05-persen-djp-perkuat-ketepatan-sasaran
+3) Artikel DJP: https://www.pajak.go.id/id/artikel/era-baru-pph-final-umkm-bentuk-nyata-insentif-tepat-sasaran
+4) Portal DJP: https://www.pajak.go.id/
+
+Catatan: File ini adalah ringkasan edukasi, bukan penetapan kewajiban pajak seseorang. Untuk keputusan yang mengikat, gunakan peraturan dan kanal resmi DJP.

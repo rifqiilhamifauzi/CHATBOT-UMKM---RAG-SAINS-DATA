@@ -1,0 +1,58 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: PENCARIAN DAN VERIFIKASI REGULASI TERKAIT UMKM
+
+Metadata
+- Sumber: Database Peraturan BPK RI
+- Portal: https://peraturan.bpk.go.id/
+- Contoh regulasi KUR 2026: https://peraturan.bpk.go.id/Details/342969/permenko-perekonomian-no-1-tahun-2026
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Basis data peraturan perundang-undangan
+
+1. TUJUAN REFERENSI
+File ini digunakan sebagai pedoman chatbot ketika perlu merujuk peraturan perundang-undangan. Portal database peraturan membantu menemukan metadata, status, abstrak, dan dokumen peraturan.
+
+2. INFORMASI YANG PERLU DIPERIKSA PADA SETIAP REGULASI
+- Judul dan nomor peraturan.
+- Tahun penetapan dan pengundangan.
+- Tanggal mulai berlaku.
+- Status peraturan: berlaku, diubah, dicabut, atau status lainnya.
+- Peraturan yang mengubah atau mencabut.
+- Materi pokok dan ruang lingkup.
+- Dokumen resmi yang tersedia.
+- Instansi penerbit.
+
+3. CONTOH PENGGUNAAN
+Jika pengguna bertanya tentang aturan KUR:
+- Cari regulasi pedoman KUR terbaru.
+- Periksa status dan tanggal berlakunya.
+- Periksa apakah aturan lama telah dicabut atau diubah.
+- Gunakan pasal/lampiran yang relevan jika dokumen lengkap tersedia.
+- Jangan hanya mengandalkan berita atau ringkasan media.
+
+Jika pengguna bertanya tentang perizinan:
+- Identifikasi regulasi OSS/perizinan yang relevan.
+- Periksa peraturan pelaksana dan perubahan terbaru.
+- Bedakan ketentuan umum dan persyaratan teknis sektoral.
+
+4. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apakah peraturan KUR tahun 2022 masih berlaku?
+Arah jawaban: Periksa status pada database peraturan dan regulasi pengganti. Jangan menjawab hanya dari ingatan atau artikel lama.
+
+Q: Di mana saya bisa membaca aturan resmi tentang suatu izin?
+Arah jawaban: Arahkan ke JDIH instansi penerbit atau Database Peraturan BPK, lalu sebutkan judul/nomor peraturan yang sudah diverifikasi.
+
+Q: Apakah berita pemerintah dapat dijadikan dasar hukum?
+Arah jawaban: Berita dapat membantu memahami kebijakan, tetapi untuk dasar hukum gunakan naskah peraturan resmi.
+
+5. BATASAN DAN PENGAMAN
+- Jangan mengarang nomor, tahun, pasal, atau status peraturan.
+- Jangan menyebut peraturan masih berlaku tanpa memeriksa status terbaru.
+- Jangan menyamakan berita siaran pers dengan naskah peraturan.
+- Jika naskah lengkap tidak tersedia, nyatakan keterbatasan dan berikan tautan sumber.
+- Untuk interpretasi hukum yang kompleks, sarankan konsultasi ke instansi berwenang atau ahli hukum.
+
+6. SUMBER
+1) Database Peraturan BPK: https://peraturan.bpk.go.id/
+2) Permenko Perekonomian Nomor 1 Tahun 2026: https://peraturan.bpk.go.id/Details/342969/permenko-perekonomian-no-1-tahun-2026
+
+Catatan: File ini merupakan panduan pencarian dan verifikasi regulasi, bukan kompilasi seluruh peraturan UMKM.

@@ -1,0 +1,74 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: SERTIFIKASI HALAL DAN PROGRAM SEHATI 2026
+
+Metadata
+- Sumber utama: Badan Penyelenggara Jaminan Produk Halal (BPJPH)
+- Portal: https://bpjph.halal.go.id/
+- Kriteria UMK SEHATI 2026: https://bpjph.halal.go.id/read/ini-kriteria-pelaku-umk-yang-dapat-mengajukan-sertifikat-halal-gratis-program-sehati-2026
+- Petunjuk teknis SEHATI 2026 (PDF): https://cmsbl.halal.go.id/uploads/1_Tahun_2026_Kepkaban_Juknis_Sehati_2026_601d2c803f.pdf
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Instansi pemerintah dan petunjuk teknis resmi
+
+1. RUANG LINGKUP
+Mencakup pengertian sertifikasi halal, gambaran mekanisme sertifikasi halal, jalur pernyataan pelaku usaha (self declare), fasilitasi SEHATI 2026, persyaratan umum UMK, dan dokumen yang disebut dalam petunjuk teknis.
+
+2. KONSEP DASAR
+Sertifikat halal merupakan pengakuan kehalalan produk yang diterbitkan melalui mekanisme sesuai ketentuan jaminan produk halal.
+BPJPH adalah badan pemerintah yang menyelenggarakan jaminan produk halal.
+Self declare adalah mekanisme sertifikasi halal berdasarkan pernyataan pelaku usaha untuk produk yang memenuhi kriteria yang ditetapkan. Mekanisme ini bukan jalur otomatis bagi semua jenis produk.
+SEHATI merupakan program fasilitasi sertifikasi halal gratis bagi pelaku usaha mikro dan kecil yang memenuhi persyaratan program pada tahun anggaran terkait.
+
+3. KRITERIA DAN PERSYARATAN SEHATI 2026
+Informasi resmi BPJPH untuk SEHATI 2026 menyebutkan kriteria yang antara lain mencakup:
+- Pemohon merupakan pelaku usaha mikro dan kecil.
+- Memiliki maksimal satu fasilitas produksi dan satu outlet/lokasi usaha.
+- Lokasi, tempat, dan alat proses produk halal dipisahkan dari proses produk tidak halal.
+- Produk termasuk jenis produk yang memenuhi kriteria self declare sesuai petunjuk teknis.
+- Tidak menggunakan bahan berbahaya yang dilarang.
+- Kehalalan produk diverifikasi oleh Pendamping PPH.
+- Persyaratan bahan, proses, penyelia halal, dan dokumen harus dipenuhi sesuai ketentuan.
+- Ketentuan teknis dan kode fasilitasi mengikuti petunjuk program tahun berjalan.
+
+Petunjuk teknis 2026 mencantumkan kode fasilitasi SEHATI26. Kode dan ketentuan tahun 2026 tidak boleh dianggap berlaku otomatis untuk tahun berikutnya.
+
+4. DOKUMEN/INFORMASI YANG DAPAT DIPERLUKAN
+Berdasarkan informasi program dan petunjuk teknis, dokumen/informasi pengajuan dapat mencakup:
+- Surat permohonan pendaftaran sertifikasi halal.
+- Pernyataan pelaku usaha untuk mekanisme self declare.
+- Akad/ikrar pernyataan kehalalan produk dan bahan.
+- Informasi atau penetapan Penyelia Halal.
+- Daftar bahan yang digunakan.
+- Proses pengolahan produk halal.
+- Nama dan foto produk.
+- Manual Sistem Jaminan Produk Halal (SJPH).
+Daftar final harus mengikuti sistem SIHALAL dan ketentuan yang berlaku pada saat pengajuan.
+
+5. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apa itu sertifikasi halal self declare?
+Arah jawaban: Jelaskan sebagai mekanisme untuk produk/pelaku usaha yang memenuhi kriteria tertentu, berdasarkan pernyataan pelaku usaha dan proses verifikasi/pendampingan sesuai ketentuan.
+
+Q: Apakah semua UMKM bisa mendapatkan sertifikat halal gratis?
+Arah jawaban: Tidak otomatis. Jelaskan bahwa program SEHATI memiliki persyaratan pelaku usaha, produk, proses, dan periode fasilitasi.
+
+Q: Apa saja dokumen untuk pengajuan halal self declare?
+Arah jawaban: Sebutkan daftar dokumen umum pada bagian 4 dan tekankan bahwa daftar final mengikuti SIHALAL serta petunjuk teknis terbaru.
+
+Q: Apakah produk yang menggunakan bahan daging bisa mengikuti self declare?
+Arah jawaban: Jangan memberi jawaban mutlak. Periksa asal bahan, sertifikat halal pemasok/RPH, proses produksi, dan kriteria produk pada petunjuk teknis.
+
+Q: Apakah pengajuan halal saya sudah disetujui?
+Arah jawaban: Chatbot tidak memiliki akses ke akun SIHALAL atau status permohonan. Minta pengguna memeriksa akun/kanal resmi BPJPH.
+
+6. BATASAN DAN PENGAMAN
+- Jangan menyatakan semua produk memenuhi kriteria self declare.
+- Jangan menyamakan sertifikat halal dengan izin edar pangan.
+- Jangan menjamin fasilitasi gratis selalu tersedia; program bergantung pada tahun anggaran, kuota, dan ketentuan.
+- Jangan mengklaim status permohonan pengguna.
+- Periksa petunjuk teknis terbaru karena kriteria dan mekanisme dapat berubah.
+
+7. SUMBER
+1) BPJPH: https://bpjph.halal.go.id/
+2) Kriteria SEHATI 2026: https://bpjph.halal.go.id/read/ini-kriteria-pelaku-umk-yang-dapat-mengajukan-sertifikat-halal-gratis-program-sehati-2026
+3) Petunjuk teknis SEHATI 2026: https://cmsbl.halal.go.id/uploads/1_Tahun_2026_Kepkaban_Juknis_Sehati_2026_601d2c803f.pdf
+
+Catatan: Persyaratan program 2026 bersifat spesifik tahun. Untuk jawaban mengenai tahun lain, gunakan petunjuk teknis tahun terkait.

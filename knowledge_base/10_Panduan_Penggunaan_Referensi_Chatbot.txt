@@ -1,0 +1,39 @@
+PANDUAN PENGGUNAAN FILE REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+
+Tanggal kompilasi: 16 Desember 2026
+
+1. DAFTAR FILE
+01_OSS_NIB_Perizinan_Usaha.txt
+02_Kementerian_UMKM_Informasi_Program.txt
+03_BPJPH_Sertifikasi_Halal_SEHATI.txt
+04_BPOM_SPPIRT_Registrasi_Pangan_Olahan.txt
+05_KUR_Pembiayaan_UMKM_2026.txt
+06_Perpajakan_UMKM_PPh_Final_2026.txt
+07_Bank_Indonesia_QRIS_Digitalisasi.txt
+08_SMESTA_Pemasaran_dan_Pengembangan_UMKM.txt
+09_JDIH_BPK_Database_Peraturan.txt
+
+2. PENGECUALIAN
+Dokumen PP Nomor 7 Tahun 2021 tidak dibuat sesuai permintaan pengguna. Tidak ada file khusus yang merangkum atau mengutip PP tersebut dalam paket ini.
+
+3. KARAKTER DOKUMEN
+File-file ini adalah ringkasan pengetahuan terstruktur untuk bahan tambahan chatbot, bukan salinan penuh dari seluruh halaman web atau peraturan. Beberapa bagian merupakan panduan respons dan contoh pertanyaan yang disusun untuk membantu chatbot memahami konteks domain UMKM.
+
+4. SARAN PEMASUKAN KE KNOWLEDGE BASE
+- Unggah file sesuai dukungan platform chatbot.
+- Jika sistem menggunakan retrieval augmented generation (RAG), pertahankan judul dan bagian agar mudah dipecah menjadi chunk.
+- Simpan URL sumber pada metadata atau isi dokumen.
+- Jangan menghapus tanggal kompilasi dan catatan masa berlaku.
+- Pisahkan sumber yang berubah cepat (KUR, pajak, MDR QRIS, program SEHATI) dari pengetahuan umum.
+- Jadwalkan pemeriksaan ulang terhadap regulasi dan program secara berkala.
+
+5. PEDOMAN RESPONS CHATBOT
+- Jawab berdasarkan informasi yang tersedia pada referensi.
+- Jika data tidak tersedia, nyatakan keterbatasan.
+- Jika pertanyaan kurang jelas, ajukan pertanyaan klarifikasi.
+- Jika pertanyaan di luar domain UMKM, jelaskan cakupan chatbot.
+- Untuk status akun, pengajuan, kuota, atau data real-time, jangan mengarang jawaban.
+- Cantumkan atau arahkan ke sumber resmi ketika jawaban menyangkut aturan, tarif, persyaratan, dan program yang dapat berubah.
+
+6. CATATAN VALIDITAS
+Kebijakan, prosedur, tarif, dan persyaratan dapat berubah setelah tanggal kompilasi. Sebelum digunakan pada chatbot produksi, periksa kembali tautan sumber dan dokumen terbaru. Khusus file pajak dan KUR, gunakan regulasi terbaru yang berlaku pada tanggal pertanyaan.

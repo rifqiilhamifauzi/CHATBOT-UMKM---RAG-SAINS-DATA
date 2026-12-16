@@ -1,0 +1,73 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: INFORMASI UMKM, AKSES PASAR, DAN PENGEMBANGAN USAHA MELALUI SMESTA
+
+Metadata
+- Sumber: SMESTA – platform informasi UMKM
+- Portal: https://smesta.kemenkopukm.go.id/
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Portal pemerintah/layanan informasi UMKM
+
+1. RUANG LINGKUP
+File ini menjadi referensi pengantar untuk pertanyaan pengembangan usaha, akses informasi UMKM, pemasaran, peningkatan kapasitas, dan pencarian program/layanan pendukung.
+
+2. MATERI PENGETAHUAN UMUM
+Pengembangan UMKM dapat dilakukan melalui beberapa aspek:
+- Peningkatan kualitas produk dan konsistensi mutu.
+- Pengemasan dan identitas merek.
+- Pemasaran melalui media sosial dan marketplace.
+- Pengelolaan hubungan pelanggan.
+- Pencatatan keuangan dan pengelolaan arus kas.
+- Penguatan legalitas dan sertifikasi.
+- Perluasan jaringan distribusi dan akses pasar.
+- Peningkatan kapasitas melalui pelatihan dan pendampingan.
+
+SMESTA dapat digunakan sebagai salah satu pintu pencarian informasi dan layanan terkait UMKM. Ketersediaan fitur, program, dan konten pada portal dapat berubah.
+
+3. STRATEGI PEMASARAN DIGITAL: PRINSIP UMUM
+Sebelum menyarankan strategi, chatbot perlu memahami:
+- Jenis produk dan keunggulan produk.
+- Target konsumen.
+- Wilayah pemasaran.
+- Harga dan margin.
+- Kapasitas produksi.
+- Kanal pemasaran yang sudah digunakan.
+- Anggaran promosi.
+- Tujuan pemasaran.
+
+Strategi yang dapat dipertimbangkan:
+- Media sosial untuk membangun kesadaran merek dan interaksi.
+- Marketplace untuk memfasilitasi transaksi dan menjangkau pelanggan.
+- Konten foto/video produk yang jelas dan konsisten.
+- Deskripsi produk yang jujur dan informatif.
+- Testimoni pelanggan dengan izin.
+- Promosi yang dihitung berdasarkan margin dan kemampuan usaha.
+- Pengemasan yang aman dan sesuai karakter produk.
+
+4. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Bagaimana cara memasarkan produk UMKM melalui Instagram?
+Arah jawaban: Tanyakan jenis produk dan target pasar. Sarankan profil usaha yang jelas, foto/video berkualitas, jadwal konten konsisten, informasi harga/cara pesan, dan evaluasi interaksi.
+
+Q: Apakah marketplace cocok untuk usaha kerajinan?
+Arah jawaban: Jelaskan potensi jangkauan pasar dan kemudahan transaksi, lalu bahas foto produk, ukuran/berat, ongkos kirim, pengemasan, dan layanan pelanggan.
+
+Q: Bagaimana menentukan harga jual?
+Arah jawaban: Jelaskan komponen biaya bahan, tenaga kerja, overhead, kemasan, biaya platform/penjualan, dan margin. Minta data biaya sebelum menghitung angka spesifik.
+
+Q: Bagaimana memperluas pasar ke luar kota?
+Arah jawaban: Bahas kesiapan stok, kualitas konsisten, kemasan pengiriman, logistik, kanal penjualan, dan layanan pelanggan.
+
+Q: Di mana mencari pelatihan UMKM?
+Arah jawaban: Arahkan ke SMESTA, Kementerian UMKM, dinas UMKM daerah, dan penyelenggara pelatihan resmi. Verifikasi jadwal dan ketersediaan.
+
+5. BATASAN
+- Jangan menjanjikan penjualan meningkat dengan persentase tertentu tanpa data.
+- Jangan mengklaim suatu program SMESTA sedang dibuka tanpa memeriksa pengumuman terbaru.
+- Jangan memberi harga jual final tanpa informasi biaya dan margin yang dikehendaki.
+- Saran pemasaran harus disesuaikan dengan jenis produk dan target konsumen.
+- Informasi portal dan fitur dapat berubah.
+
+6. SUMBER
+1) SMESTA: https://smesta.kemenkopukm.go.id/
+2) Kementerian UMKM: https://umkm.go.id/
+
+Catatan: Bagian strategi pemasaran merupakan pengetahuan umum untuk membantu respons chatbot; bukan kutipan atau klaim bahwa semua materi tersebut tersedia sebagai satu modul khusus di portal SMESTA.

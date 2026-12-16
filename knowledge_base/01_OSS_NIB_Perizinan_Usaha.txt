@@ -1,0 +1,76 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: OSS, NOMOR INDUK BERUSAHA (NIB), DAN PERIZINAN BERUSAHA
+
+Metadata
+- Sumber utama: Online Single Submission (OSS) Indonesia
+- Portal: https://oss.go.id/
+- Panduan pembuatan NIB: https://oss.go.id/id/panduan/676a8758cde449ca8bf75911
+- Dokumen panduan NIB: https://s3.oss.go.id/oss/cms/Panduan-Pembuatan-NIB-0ee67823e1f8138ce764ef9a9b7df77d.pdf
+- Panduan OSS untuk UMK: https://oss.go.id/id/panduan
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Portal dan panduan resmi pemerintah
+
+1. RUANG LINGKUP PENGETAHUAN
+Referensi ini mencakup informasi umum tentang OSS, NIB, pendaftaran perizinan berusaha, pemilihan kegiatan usaha/KBLI, dan gambaran perizinan berusaha berbasis risiko.
+
+2. RINGKASAN MATERI
+- OSS merupakan sistem elektronik untuk penyelenggaraan perizinan berusaha.
+- NIB adalah identitas pelaku usaha yang diterbitkan melalui sistem OSS.
+- Pelaku usaha mengisi data identitas, data usaha, lokasi/kegiatan usaha, dan informasi lain yang diminta sistem.
+- Pemilihan KBLI perlu disesuaikan dengan kegiatan usaha yang benar-benar dijalankan.
+- Perizinan berusaha ditentukan berdasarkan tingkat risiko kegiatan usaha. Persyaratan dan keluaran perizinan dapat berbeda menurut tingkat risiko.
+- Pada panduan OSS, pelaku usaha diminta melengkapi informasi kegiatan usaha dan perizinan sesuai hasil validasi risiko.
+- Perubahan data, penambahan kegiatan usaha, atau pemenuhan persyaratan lanjutan perlu dilakukan melalui prosedur yang tersedia di OSS.
+
+3. KONSEP PENTING UNTUK CHATBOT
+NIB:
+Nomor identitas pelaku usaha yang diterbitkan melalui OSS. Jangan menyamakan NIB dengan seluruh izin operasional/izin edar produk.
+
+KBLI:
+Klasifikasi Baku Lapangan Usaha Indonesia yang digunakan untuk mengidentifikasi kegiatan usaha. Chatbot sebaiknya meminta deskripsi aktivitas usaha sebelum menyarankan kode KBLI tertentu.
+
+Perizinan berbasis risiko:
+Persyaratan perizinan mengikuti tingkat risiko kegiatan usaha. Jangan menyatakan bahwa semua usaha cukup memiliki NIB tanpa memeriksa kegiatan dan tingkat risikonya.
+
+OSS:
+Sistem pengajuan dan pengelolaan perizinan. Status pengajuan individual tidak dapat diketahui chatbot tanpa akses akun atau data resmi terkait.
+
+4. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apa fungsi NIB bagi pelaku UMKM?
+Arah jawaban: Jelaskan NIB sebagai identitas pelaku usaha yang diterbitkan melalui OSS dan menjadi bagian penting dari legalitas/perizinan berusaha. Terangkan bahwa izin tambahan dapat bergantung pada kegiatan dan tingkat risiko.
+
+Q: Bagaimana cara membuat NIB?
+Arah jawaban: Berikan gambaran umum: akses OSS, daftar/login, isi data pelaku usaha, masukkan informasi kegiatan usaha dan KBLI, lengkapi data yang diminta, periksa hasil validasi risiko, lalu ikuti proses penerbitan pada sistem. Arahkan ke panduan OSS terbaru.
+
+Q: Apakah satu NIB dapat digunakan untuk beberapa kegiatan usaha?
+Arah jawaban: Jelaskan bahwa kegiatan usaha perlu dicantumkan dan dikelola sesuai ketentuan OSS. Jangan memberi kepastian untuk kasus spesifik tanpa memeriksa aturan dan konfigurasi kegiatan usahanya.
+
+Q: Apa perbedaan NIB dan izin edar?
+Arah jawaban: NIB merupakan identitas/perizinan berusaha, sedangkan izin edar berkaitan dengan pemenuhan ketentuan untuk produk tertentu. Produk pangan olahan dapat memerlukan proses registrasi/izin edar sesuai kategori dan karakteristiknya.
+
+Q: Apakah NIB saya sudah terbit?
+Arah jawaban: Chatbot tidak dapat memeriksa akun OSS pengguna. Minta pengguna memeriksa akun OSS atau kanal resmi OSS.
+
+5. INFORMASI YANG PERLU DIKLARIFIKASI
+Sebelum memberi saran perizinan, tanyakan bila relevan:
+- Apa jenis produk atau jasa yang dijalankan?
+- Bagaimana proses produksi atau penyediaan jasanya?
+- Apakah usaha dilakukan oleh perseorangan atau badan usaha?
+- Di mana lokasi kegiatan usaha?
+- Apakah usaha sudah berjalan?
+- Apakah pengguna menanyakan NIB, izin operasional, izin edar, atau sertifikat produk?
+
+6. BATASAN DAN PENGAMAN JAWABAN
+- Jangan menjamin bahwa semua usaha hanya membutuhkan NIB.
+- Jangan menebak kode KBLI tanpa memahami kegiatan usaha.
+- Jangan menyatakan status penerbitan NIB atau status permohonan pengguna tanpa akses data.
+- Persyaratan OSS dapat berubah. Gunakan panduan dan ketentuan terbaru di portal OSS.
+- Untuk kasus yang memerlukan interpretasi hukum atau teknis, arahkan pengguna ke OSS/BKPM atau instansi berwenang.
+
+7. SUMBER
+1) OSS Indonesia: https://oss.go.id/
+2) Panduan OSS: https://oss.go.id/id/panduan
+3) Panduan Pembuatan NIB: https://oss.go.id/id/panduan/676a8758cde449ca8bf75911
+4) PDF Panduan Pembuatan NIB: https://s3.oss.go.id/oss/cms/Panduan-Pembuatan-NIB-0ee67823e1f8138ce764ef9a9b7df77d.pdf
+
+Catatan: File ini merupakan ringkasan pengetahuan untuk chatbot, bukan pengganti panduan resmi OSS atau keputusan perizinan dari instansi berwenang.

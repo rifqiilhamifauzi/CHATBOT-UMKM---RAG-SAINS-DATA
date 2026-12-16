@@ -1,0 +1,67 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: QRIS, PEMBAYARAN DIGITAL, DAN DIGITALISASI UMKM
+
+Metadata
+- Sumber utama: Bank Indonesia
+- Portal: https://www.bi.go.id/
+- Panduan MDR QRIS: https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx
+- Panduan menjadi merchant QRIS (publikasi BI): https://www.bi.go.id/id/publikasi/E-Magazine/Documents/Bicara_Edisi-108-2025-Terus-Dorong-Digitalisasi-Pengguna-Terlindungi.pdf
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Informasi resmi Bank Indonesia
+
+1. RUANG LINGKUP
+Mencakup pengertian QRIS, gambaran pendaftaran merchant, peran penyedia jasa pembayaran, Merchant Discount Rate (MDR), dan manfaat pembayaran digital untuk usaha.
+
+2. KONSEP DASAR
+QRIS adalah standar kode QR pembayaran yang ditetapkan Bank Indonesia untuk memfasilitasi pembayaran menggunakan berbagai aplikasi pembayaran yang mendukung QRIS.
+Merchant adalah pelaku usaha yang menerima pembayaran melalui QRIS.
+Penyedia Jasa Pembayaran (PJP) merupakan pihak yang memfasilitasi layanan pembayaran dan proses pendaftaran merchant.
+MDR adalah biaya layanan yang dikenakan kepada merchant sesuai ketentuan kategori dan transaksi. MDR bukan biaya yang boleh diasumsikan sama untuk semua merchant.
+
+3. GAMBARAN MENJADI MERCHANT QRIS
+Berdasarkan panduan BI, gambaran prosesnya:
+- Pelaku usaha memilih PJP QRIS yang terdaftar/berizin sesuai ketentuan.
+- Pelaku usaha melengkapi data usaha dan dokumen yang diminta PJP.
+- PJP melakukan verifikasi.
+- Setelah disetujui, merchant memperoleh Merchant ID dan kode QRIS.
+- Merchant mengikuti petunjuk penggunaan aplikasi/layanan merchant dari PJP.
+
+Persyaratan rinci, waktu proses, dan biaya administrasi dapat berbeda menurut PJP. Chatbot harus mengarahkan pengguna ke PJP yang dipilih untuk detail pendaftaran.
+
+4. MDR DAN PERUBAHAN KEBIJAKAN
+Besaran MDR dapat berubah berdasarkan kebijakan Bank Indonesia, kategori merchant, dan nominal transaksi. Halaman BI yang dirujuk memuat kebijakan MDR dengan tanggal efektif tertentu.
+Jangan menyimpan angka MDR sebagai nilai permanen tanpa tanggal berlaku. Saat menjawab angka MDR, sebutkan tanggal efektif sumber dan anjurkan verifikasi ke halaman BI terbaru.
+
+5. MANFAAT QRIS UNTUK UMKM
+- Memudahkan pelanggan melakukan pembayaran nontunai.
+- Mengurangi kebutuhan menyediakan uang kembalian.
+- Menyediakan alternatif pembayaran digital.
+- Dapat membantu pencatatan transaksi melalui layanan PJP, tergantung fitur yang tersedia.
+- Memperluas pilihan metode pembayaran bagi pelanggan.
+
+6. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apa manfaat QRIS untuk usaha mikro?
+Arah jawaban: Jelaskan kemudahan menerima pembayaran digital, pilihan pembayaran yang luas, dan kemudahan transaksi. Jangan menjanjikan peningkatan omzet secara pasti.
+
+Q: Bagaimana cara mendaftar QRIS?
+Arah jawaban: Jelaskan proses umum melalui PJP QRIS, pengisian data usaha, verifikasi, dan penerbitan kode QRIS. Arahkan untuk memeriksa daftar PJP resmi.
+
+Q: Apakah menggunakan QRIS dikenakan biaya?
+Arah jawaban: Jelaskan adanya MDR sesuai kategori merchant dan ketentuan BI. Angka harus memakai sumber terbaru dan tanggal efektif.
+
+Q: Apakah semua aplikasi pembayaran dapat digunakan untuk memindai QRIS?
+Arah jawaban: Jelaskan secara umum bahwa QRIS dirancang sebagai standar interoperabilitas, tetapi aplikasi harus mendukung layanan QRIS.
+
+7. BATASAN DAN PENGAMAN
+- Jangan menyebut tarif MDR tanpa tanggal acuan.
+- Jangan menganggap semua PJP memiliki prosedur dan biaya tambahan yang sama.
+- Jangan menjanjikan QRIS otomatis meningkatkan penjualan.
+- Jangan meminta PIN, OTP, kata sandi, atau data rahasia pembayaran pengguna.
+- Untuk kendala transaksi atau status pembayaran, arahkan ke PJP/bank terkait.
+
+8. SUMBER
+1) Bank Indonesia: https://www.bi.go.id/
+2) MDR QRIS: https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx
+3) Panduan merchant QRIS: https://www.bi.go.id/id/publikasi/E-Magazine/Documents/Bicara_Edisi-108-2025-Terus-Dorong-Digitalisasi-Pengguna-Terlindungi.pdf
+
+Catatan: Ketentuan MDR dapat diperbarui. Gunakan halaman BI terbaru untuk jawaban yang menyebut tarif.

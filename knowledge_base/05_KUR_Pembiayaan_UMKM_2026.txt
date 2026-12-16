@@ -1,0 +1,69 @@
+REFERENSI KNOWLEDGE BASE CHATBOT UMKM
+TOPIK: KREDIT USAHA RAKYAT (KUR) DAN PEMBIAYAAN UMKM
+
+Metadata
+- Sumber utama: Kementerian Koordinator Bidang Perekonomian
+- Portal: https://www.ekon.go.id/
+- Permenko Perekonomian Nomor 1 Tahun 2026 pada JDIH BPK: https://peraturan.bpk.go.id/Details/342969/permenko-perekonomian-no-1-tahun-2026
+- Publikasi kebijakan KUR 2026: https://ekon.go.id/publikasi/detail/6784/konsolidasi-kredit-program-pemerintah-2026-perkuat-pedoman-pelaksanaan-kredit-program-optimalkan-penyaluran-dan-wujudkan-pertumbuhan-ekonomi-inklusif-berbasis-usaha-mikro-dan-kecil
+- Tanggal kompilasi: 16 Desember 2026
+- Jenis sumber: Regulasi dan publikasi resmi pemerintah
+
+1. RUANG LINGKUP
+Mencakup pengertian KUR, gambaran skema KUR, pedoman pelaksanaan tahun 2026, pertanyaan kelayakan umum, proses pengajuan, serta perbedaan pembiayaan dan bantuan hibah.
+
+2. INFORMASI REGULASI
+Permenko Perekonomian Nomor 1 Tahun 2026 mengatur pedoman pelaksanaan KUR, termasuk ketentuan umum, pelaksanaan dan penyaluran, pembinaan, pengawasan, evaluasi, serta ketentuan peralihan dan penutup.
+Peraturan tersebut berlaku sejak 13 Januari 2026 dan mencabut Permenko Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan KUR.
+
+Publikasi Kemenko Perekonomian mengenai kebijakan 2026 menyebutkan:
+- KUR Super Mikro memiliki suku bunga efektif 3% per tahun.
+- KUR Mikro dan KUR Kecil untuk sektor produksi serta perdagangan berorientasi ekspor disebut memiliki suku bunga efektif 6% per tahun.
+- Ketentuan suku bunga, sektor, akses, plafon, dan persyaratan harus dibaca bersama regulasi dan kebijakan penyalur yang berlaku.
+Informasi angka tersebut adalah ringkasan kebijakan 2026 dan tidak boleh dipakai sebagai kepastian untuk seluruh skema atau tahun lain.
+
+3. KONSEP DASAR
+KUR adalah program kredit/pembiayaan untuk meningkatkan akses pembiayaan bagi usaha produktif yang memenuhi ketentuan.
+KUR bukan bantuan hibah. Dana yang diterima merupakan kredit/pembiayaan yang harus dibayar sesuai perjanjian dengan penyalur.
+Penyalur dan ketentuan teknis dapat memengaruhi dokumen, proses analisis, dan persetujuan.
+
+4. INFORMASI YANG PERLU DITANYAKAN
+- Jenis dan sektor usaha.
+- Lama usaha berjalan.
+- Lokasi usaha.
+- Tujuan pembiayaan (modal kerja atau investasi).
+- Perkiraan kebutuhan dana.
+- Legalitas usaha yang dimiliki.
+- Riwayat pembiayaan/kredit yang relevan.
+- Apakah pengguna mencari KUR atau bentuk bantuan nonkredit.
+
+5. CONTOH PERTANYAAN DAN ARAH JAWABAN
+Q: Apa itu KUR?
+Arah jawaban: Jelaskan sebagai program kredit/pembiayaan untuk usaha produktif yang memenuhi kriteria dan ketentuan program.
+
+Q: Apakah usaha yang baru berjalan enam bulan bisa mengajukan KUR?
+Arah jawaban: Jangan langsung menjamin. Kelayakan bergantung pada jenis skema, persyaratan masa usaha, sektor, dan kebijakan penyalur. Periksa pedoman KUR terbaru.
+
+Q: Apakah KUR harus menggunakan jaminan?
+Arah jawaban: Hindari jawaban mutlak. Jelaskan bahwa ketentuan agunan mengikuti jenis KUR, regulasi, dan penilaian penyalur. Rujuk aturan terbaru dan bank/lembaga penyalur.
+
+Q: Apakah pengajuan KUR pasti disetujui jika persyaratan lengkap?
+Arah jawaban: Tidak. Persetujuan bergantung pada verifikasi, penilaian kelayakan, dan keputusan penyalur.
+
+Q: Apakah KUR merupakan bantuan gratis?
+Arah jawaban: Tidak. KUR merupakan kredit/pembiayaan yang wajib dibayar kembali sesuai akad/perjanjian.
+
+6. BATASAN DAN PENGAMAN
+- Jangan menjamin pengajuan pengguna akan disetujui.
+- Jangan menyebut satu suku bunga berlaku untuk seluruh jenis KUR tanpa memeriksa skema.
+- Jangan mengarang plafon, tenor, agunan, kuota, atau daftar bank penyalur.
+- Data status pengajuan individual tidak tersedia bagi chatbot kecuali ada integrasi resmi.
+- Gunakan regulasi terbaru; jangan menjadikan pedoman 2022 sebagai acuan utama setelah dicabut.
+- Untuk simulasi cicilan, nyatakan asumsi, suku bunga, tenor, dan biaya yang digunakan.
+
+7. SUMBER
+1) Permenko Perekonomian Nomor 1 Tahun 2026: https://peraturan.bpk.go.id/Details/342969/permenko-perekonomian-no-1-tahun-2026
+2) Publikasi Kemenko Perekonomian: https://ekon.go.id/publikasi/detail/6784/konsolidasi-kredit-program-pemerintah-2026-perkuat-pedoman-pelaksanaan-kredit-program-optimalkan-penyaluran-dan-wujudkan-pertumbuhan-ekonomi-inklusif-berbasis-usaha-mikro-dan-kecil
+3) Portal Kemenko Perekonomian: https://www.ekon.go.id/
+
+Catatan: Persetujuan kredit merupakan keputusan lembaga penyalur. File ini hanya menyediakan informasi umum dan bukan penilaian kredit individual.
