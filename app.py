@@ -1,13 +1,17 @@
 """Asisten UMKM: Chatbot konsultasi bisnis berbasis RAG menggunakan Streamlit, FAISS, dan Gemini."""
 
 import html
+import json
 import os
 from pathlib import Path
 
 import streamlit as st
 from dotenv import load_dotenv
 from langchain_community.vectorstores import FAISS
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage, ToolMessage
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
+
+from umkm_tools import TOOL_MAP, UMKM_FINANCE_TOOLS
 
 
 # 1. KONFIGURASI HALAMAN & DIREKTORI
@@ -45,6 +49,16 @@ STARTER_TOPICS = [
         "icon": ":material/campaign:",
         "label": "Strategi branding UMKM pemula",
         "prompt": "Bagaimana strategi branding dan pemasaran di media sosial yang efektif untuk UMKM pemula?",
+    },
+    {
+        "icon": ":material/price_change:",
+        "label": "Simulasi HPP & harga jual (contoh)",
+        "prompt": "Hitung HPP untuk produksi 100 pcs dengan bahan baku Rp600.000, kemasan Rp150.000, dan tenaga kerja Rp250.000, lalu simulasikan opsi harga jualnya jika biaya tetap Rp1.500.000 per bulan.",
+    },
+    {
+        "icon": ":material/monitoring:",
+        "label": "Hitung BEP & laba bersih (contoh)",
+        "prompt": "Jika HPP produk Rp12.000, harga jual Rp20.000, dan biaya tetap Rp2.400.000 per bulan, berapa BEP-nya dan berapa keuntungan serta margin jika terjual 400 unit?",
     },
 ]
 
@@ -328,6 +342,25 @@ div[data-testid="stMainBlockContainer"] .stButton > button p {
     margin-bottom: 0.2rem;
 }
 
+.tool-card {
+    background: var(--palette-aqua-soft);
+    border-left: 3px solid var(--palette-aqua-deep);
+    padding: 0.6rem 0.85rem;
+    margin: 0.45rem 0 0.65rem 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--text-ink);
+}
+
+.tool-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--palette-aqua-deep);
+    margin-bottom: 0.25rem;
+}
+
 /* Chat Input */
 [data-testid="stChatInput"] > div {
     border-radius: 12px;
@@ -417,11 +450,81 @@ def extract_answer_text(response):
 
 
 
-# 5. FUNGSI RAG CHATBOT
+# 5. FUNGSI RAG, MEMORY & FUNCTION CALLING CHATBOT
 
-def rag_chat(vectorstore, llm, question, k=3):
-    """Mencari k potongan dokumen relevan lalu menghasilkan jawaban terstruktur via Gemini."""
-    retrieved_docs = vectorstore.similarity_search(question, k=k)
+MAX_TOOL_ITERATIONS = 5
+MAX_HISTORY_MESSAGES = 10
+
+
+def build_history_messages(chat_history, max_messages=MAX_HISTORY_MESSAGES):
+    """Mengonversi riwayat chat Streamlit menjadi daftar pesan LangChain untuk konteks LLM."""
+    if not chat_history:
+        return []
+
+    recent_history = chat_history[-max_messages:]
+    history_messages = []
+
+    for msg in recent_history:
+        role = msg.get("role")
+        content = msg.get("content", "")
+        if role == "user":
+            history_messages.append(HumanMessage(content=content))
+        elif role == "assistant":
+            tool_logs = msg.get("tool_logs") or []
+            if tool_logs:
+                tool_summary = "; ".join(
+                    f"{log['name']}({json.dumps(log['args'], ensure_ascii=False)}) => {json.dumps(log['output'], ensure_ascii=False)}"
+                    for log in tool_logs
+                )
+                content = f"{content}\n\n[Ringkasan hasil kalkulasi sebelumnya: {tool_summary}]"
+            history_messages.append(AIMessage(content=content))
+
+    return history_messages
+
+
+def contextualize_question(llm, question, chat_history):
+    """Menulis ulang pertanyaan lanjutan yang bergantung pada riwayat chat menjadi kueri pencarian mandiri untuk FAISS."""
+    if not chat_history:
+        return question
+
+    history_lines = []
+    for msg in chat_history[-6:]:
+        speaker = "Pengguna" if msg.get("role") == "user" else "Asisten"
+        text = " ".join(str(msg.get("content", "")).split())
+        if len(text) > 350:
+            text = text[:347].rstrip() + "..."
+        history_lines.append(f"{speaker}: {text}")
+
+    history_text = "\n".join(history_lines)
+    rewrite_prompt = f"""
+Berdasarkan riwayat percakapan di bawah, ubahlah pesan terbaru pengguna menjadi satu kalimat kueri pencarian yang lengkap dan mandiri dalam bahasa Indonesia untuk mencari dokumen di basis pengetahuan UMKM.
+
+Aturan:
+1. Jika pesan terbaru singkat atau merujuk jawaban sebelumnya (misalnya "belum", "iya", "kalau yang syariah gimana?", "terus cara daftarnya?"), gabungkan konteks dari riwayat percakapan agar maksudnya jelas untuk pencarian dokumen.
+2. Jika pesan terbaru sudah lengkap dan berdiri sendiri, pertahankan maksud aslinya tanpa menambah topik baru.
+3. Jangan menjawab pertanyaan. Keluarkan HANYA kalimat kueri pencarian akhirnya saja tanpa penjelasan tambahan.
+
+RIWAYAT PERCAKAPAN:
+{history_text}
+
+PESAN TERBARU PENGGUNA:
+{question}
+
+KUERI PENCARIAN MANDIRI:
+""".strip()
+
+    try:
+        rewritten = extract_answer_text(llm.invoke([HumanMessage(content=rewrite_prompt)])).strip()
+        return rewritten or question
+    except Exception:
+        return question
+
+
+def rag_chat(vectorstore, llm, question, k=3, chat_history=None):
+    """Menggabungkan conversation history, retrieval FAISS, dan function calling Gemini."""
+    history_messages = build_history_messages(chat_history or [])
+    search_query = contextualize_question(llm, question, chat_history or [])
+    retrieved_docs = vectorstore.similarity_search(search_query, k=k)
 
     context_blocks = []
     for i, doc in enumerate(retrieved_docs, start=1):
@@ -435,28 +538,86 @@ def rag_chat(vectorstore, llm, question, k=3):
 
     context = "\n\n".join(context_blocks)
 
-    prompt = f"""
+    system_prompt = """
 Kamu adalah Asisten UMKM, chatbot pendamping bagi pelaku Usaha Mikro, Kecil, dan Menengah di Indonesia.
 
-Jawablah pertanyaan pengguna berdasarkan konteks dokumen referensi berikut.
+Ketentuan umum:
+1. Gunakan bahasa Indonesia yang sederhana, ramah, jelas, dan terstruktur (gunakan poin, langkah, atau tabel jika membantu).
+2. Perhatikan riwayat percakapan sebelumnya agar jawaban lanjutan (seperti "belum", "iya", atau rujukan ke topik dan angka sebelumnya) tetap nyambung dan kontekstual.
+3. Untuk pertanyaan konsep, aturan, perizinan, atau panduan, jawablah berdasarkan KONTEKS dokumen referensi yang diberikan.
+4. Jangan mengarang informasi, angka aturan, atau sumber di luar konteks dokumen maupun hasil perhitungan tool.
+5. Jika informasi regulasi/panduan tidak tersedia di dokumen, sampaikan dengan jujur bahwa informasi tersebut belum ditemukan dalam basis pengetahuan.
 
-Ketentuan:
-1. Gunakan bahasa Indonesia yang sederhana, ramah, jelas, dan terstruktur (gunakan poin atau langkah jika membantu).
-2. Jangan mengarang informasi, angka aturan, atau sumber di luar konteks dokumen.
-3. Jika informasi tidak tersedia di dokumen, sampaikan dengan jujur bahwa informasi tersebut belum ditemukan dalam basis pengetahuan.
-4. Sertakan contoh praktis atau ilustrasi perhitungan apabila tersedia dalam dokumen.
-
-KONTEKS:
-{context}
-
-PERTANYAAN:
-{question}
-
-JAWABAN:
+Ketentuan Function Calling (Kalkulator Bisnis):
+1. Tersedia fungsi/tool kalkulator untuk:
+   - `hitung_hpp`: menghitung HPP total & per unit (metode produksi maupun dagang).
+   - `hitung_bep`: menghitung titik impas (BEP unit & rupiah) dan penjualan untuk target laba.
+   - `hitung_keuntungan_dan_margin`: menghitung omzet, laba kotor, laba bersih, gross margin, net margin, markup, dan dampak diskon.
+   - `simulasi_harga_jual`: mensimulasikan beberapa skenario harga jual (berdasarkan target margin atau daftar harga uji).
+2. Jika pengguna meminta perhitungan angka untuk topik di atas dan parameter yang dibutuhkan tersedia (termasuk dari percakapan sebelumnya), WAJIB panggil tool yang sesuai. Jangan menghitung angka secara manual tanpa memanggil tool.
+3. Anda boleh memanggil lebih dari satu tool secara berurutan jika perlu (misalnya `hitung_hpp` terlebih dahulu lalu `hitung_bep` atau `simulasi_harga_jual`).
+4. Jika pengguna meminta perhitungan tetapi angka penting belum diberikan (misalnya biaya tetap atau harga jual belum ada), jangan mengarang angka—jelaskan rumus singkatnya dan tanyakan data yang kurang.
+5. Sajikan hasil perhitungan dari tool dengan format mata uang Rupiah yang rapi dan penjelasan praktis untuk pelaku UMKM.
 """
 
-    response = llm.invoke(prompt)
-    answer = extract_answer_text(response)
+    user_prompt = f"""
+KONTEKS DOKUMEN:
+{context}
+
+PERTANYAAN PENGGUNA:
+{question}
+"""
+
+    llm_with_tools = llm.bind_tools(UMKM_FINANCE_TOOLS)
+    messages = [
+        SystemMessage(content=system_prompt.strip()),
+        *history_messages,
+        HumanMessage(content=user_prompt.strip()),
+    ]
+
+    tool_logs = []
+    response = None
+
+    for _ in range(MAX_TOOL_ITERATIONS):
+        response = llm_with_tools.invoke(messages)
+        messages.append(response)
+
+        tool_calls = getattr(response, "tool_calls", None) or []
+        if not tool_calls:
+            break
+
+        for tc in tool_calls:
+            tool_name = tc["name"]
+            tool_args = tc.get("args", {})
+            tool_fn = TOOL_MAP.get(tool_name)
+
+            if tool_fn is None:
+                tool_output = {"status": "error", "pesan": f"Fungsi '{tool_name}' tidak ditemukan."}
+            else:
+                try:
+                    tool_output = tool_fn.invoke(tool_args)
+                except Exception as tool_err:
+                    tool_output = {"status": "error", "pesan": f"Gagal menjalankan {tool_name}: {tool_err}"}
+
+            tool_logs.append({
+                "name": tool_name,
+                "args": tool_args,
+                "output": tool_output,
+            })
+
+            messages.append(
+                ToolMessage(
+                    content=json.dumps(tool_output, ensure_ascii=False),
+                    tool_call_id=tc["id"],
+                    name=tool_name,
+                )
+            )
+    else:
+        # Jika batas iterasi tool tercapai, panggil LLM tanpa tools untuk merangkum hasil akhir
+        if response is not None and getattr(response, "tool_calls", None):
+            response = llm.invoke(messages)
+
+    answer = extract_answer_text(response) if response is not None else ""
 
     seen_labels = set()
     references = []
@@ -466,7 +627,27 @@ JAWABAN:
             seen_labels.add(entry["label"])
             references.append(entry)
 
-    return answer, references
+    return answer, references, tool_logs
+
+
+def render_tool_calls(tool_logs):
+    """Menampilkan detail fungsi yang dipanggil LLM (Function Calling) beserta parameter dan hasilnya."""
+    if not tool_logs:
+        return
+
+    with st.expander(f"Hasil Function Calling ({len(tool_logs)} pemanggilan)"):
+        for idx, log in enumerate(tool_logs, start=1):
+            safe_name = html.escape(log["name"])
+            st.markdown(
+                f'<div class="tool-card">'
+                f'<div class="tool-meta">{idx}. {safe_name}()</div>'
+                f'</div>',
+                unsafe_allow_html=True,
+            )
+            st.caption("Argumen:")
+            st.json(log["args"])
+            st.caption("Hasil Perhitungan:")
+            st.json(log["output"])
 
 
 def render_references(references):
@@ -556,6 +737,10 @@ with st.sidebar:
         else:
             st.caption("Belum ada metadata sumber.")
 
+    with st.expander("Fungsi Kalkulator (Function Calling)", expanded=False):
+        for tool_fn in UMKM_FINANCE_TOOLS:
+            st.caption(f"• `{tool_fn.name}`")
+
     st.divider()
 
     if st.button(
@@ -563,6 +748,7 @@ with st.sidebar:
         icon=":material/refresh:",
         use_container_width=True,
         disabled=len(st.session_state.messages) == 0,
+        help="Menghapus tampilan chat dan memori percakapan pada sesi ini.",
     ):
         st.session_state.messages = []
         st.rerun()
@@ -596,6 +782,7 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"], avatar=avatar):
         st.markdown(message["content"])
         if message["role"] == "assistant":
+            render_tool_calls(message.get("tool_logs", []))
             render_references(message.get("references", []))
 
 # Input dari chat_input atau tombol topik awal
@@ -630,6 +817,7 @@ if not st.session_state.messages and not active_question:
 
 # Memproses pertanyaan aktif
 if active_question:
+    prior_history = list(st.session_state.messages)
     st.session_state.messages.append({
         "role": "user",
         "content": active_question,
@@ -639,15 +827,23 @@ if active_question:
         st.markdown(active_question)
 
     with st.chat_message("assistant", avatar=":material/storefront:"):
-        with st.spinner("Menelusuri basis pengetahuan UMKM..."):
+        with st.spinner("Menelusuri basis pengetahuan & menghitung analisis bisnis..."):
             try:
-                answer, references = rag_chat(vectorstore, llm, active_question, k=top_k)
+                answer, references, tool_logs = rag_chat(
+                    vectorstore,
+                    llm,
+                    active_question,
+                    k=top_k,
+                    chat_history=prior_history,
+                )
                 st.markdown(answer)
+                render_tool_calls(tool_logs)
                 render_references(references)
 
                 st.session_state.messages.append({
                     "role": "assistant",
                     "content": answer,
+                    "tool_logs": tool_logs,
                     "references": references,
                 })
             except Exception as err:
